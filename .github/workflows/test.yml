@@ -34,7 +34,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - uses: shogo82148/actions-setup-perl@84c44b5a14f12b311f1bf3d2a70c8807f30b7ab2 # v1
+      - uses: shogo82148/actions-setup-perl@019b7dedd0b3c8fd7cb3224ce86086aefa356fcb # v1
         with:
           perl-version: ${{ matrix.perl }}
           distribution: ${{ matrix.distribution || 'default' }}
@@ -117,7 +117,7 @@ jobs:
           ref: 2df0eae1d22b0fb4b59655499915ec2553ed8d55
           path: .author/ham-rtty
           persist-credentials: false
-      - uses: shogo82148/actions-setup-perl@84c44b5a14f12b311f1bf3d2a70c8807f30b7ab2 # v1
+      - uses: shogo82148/actions-setup-perl@019b7dedd0b3c8fd7cb3224ce86086aefa356fcb # v1
         with:
           perl-version: '5.40'
       - name: Test both real codecs without PDL
@@ -148,7 +148,7 @@ jobs:
           ref: 2df0eae1d22b0fb4b59655499915ec2553ed8d55
           path: .author/ham-rtty
           persist-credentials: false
-      - uses: shogo82148/actions-setup-perl@84c44b5a14f12b311f1bf3d2a70c8807f30b7ab2 # v1
+      - uses: shogo82148/actions-setup-perl@019b7dedd0b3c8fd7cb3224ce86086aefa356fcb # v1
         with:
           perl-version: '5.40'
       - name: Install author tools
