@@ -1,6 +1,7 @@
 Revision history for Ham-QSO
 
 {{$NEXT}}
+    - Require XML::Parser 2.61+ for ADX import and update the CI action license records.
     - Preserve event ID 0 and abort reason 0 in session decisions.
     - Reject directed exchanges whose sender and recipient are the same station.
     - Read replay JSON as UTF-8 and diagnose invalid operator names.

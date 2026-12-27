@@ -16,7 +16,7 @@ Time::HiRes, POSIX, Encode 3.12+ and Cwd/PathTools 3.65+. The latter minimums
 exclude the affected releases documented in the upstream
 [Encode security release](https://github.com/dankogai/p5-encode/commit/527e482dc70b035d0df4f8c77a00d81f8d775c74)
 and [PathTools change history](https://metacpan.org/dist/PathTools/changes).
-ADX import optionally loads XML::Parser 2.59+;
+ADX import optionally loads XML::Parser 2.61+;
 official XSD validation optionally loads XML::LibXML 2.0213+ and its native
 dependencies. These optional libraries are separately installed and are not
 bundled in the distribution. Their licensing is recorded in

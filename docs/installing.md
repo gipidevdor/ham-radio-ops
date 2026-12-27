@@ -26,7 +26,7 @@ No absolute developer-machine paths are embedded in the repository. Windows uses
 selected codec raises QSO_E_DEPENDENCY; it never selects a different mode.
 
 The [station log and ADIF codec](logbook.md) use core Perl modules for the journal,
-ADI and ADX export. ADX import optionally requires XML::Parser 2.59+; validating
+ADI and ADX export. ADX import optionally requires XML::Parser 2.61+; validating
 against the bundled official schemas additionally requires XML::LibXML 2.0213+.
 These are separately installed dependencies, not bundled native libraries.
 The official CC0 schema files are installed with the library and need no network.

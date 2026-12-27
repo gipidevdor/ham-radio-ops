@@ -79,7 +79,7 @@ my %operations = (
 if (
     eval {
         require XML::Parser;
-        XML::Parser->VERSION('2.59');
+        XML::Parser->VERSION('2.61');
         require XML::LibXML;
         XML::LibXML->VERSION('2.0213');
         1;

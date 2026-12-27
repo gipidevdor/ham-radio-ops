@@ -59,6 +59,13 @@ for my $format (qw(json yml)) {
     ok($runtime->accepts_module('Cwd',     '3.65'), "$path accepts the patched PathTools minimum");
     ok(!$runtime->accepts_module('Encode', '3.11'), "$path rejects vulnerable Encode releases");
     ok($runtime->accepts_module('Encode',  '3.12'), "$path accepts the patched Encode minimum");
+
+    if ($format eq 'json') {
+        is($prereqs->{runtime}{suggests}{'XML::Parser'},
+            '2.61', "$path suggests a patched XML parser");
+        is($prereqs->{develop}{requires}{'XML::Parser'}, '2.61',
+            "$path tests a patched XML parser");
+    }
     is(
         $metadata->resources->{repository}{url},
         'https://github.com/gipidevdor/ham-radio-ops.git',

@@ -128,7 +128,7 @@ Incompatible application identities fail explicitly. Decimal ranges use exact
 comparison, historical region entries retain every date/DXCC period, and malformed
 nested XML cannot be interpreted as a second container or an extra contact.
 
-ADX import uses optional XML::Parser 2.59+. Official schema validation additionally
+ADX import uses optional XML::Parser 2.61+. Official schema validation additionally
 uses XML::LibXML 2.0213+. Both are separately installed; the semantic engine and
 journal do not need a native XML dependency. DTDs/external entities, nested field
 markup and CDATA inside ADX fields are rejected. `validate_adx` applies the bundled

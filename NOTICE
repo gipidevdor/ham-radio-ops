@@ -86,7 +86,7 @@ Artistic-licensed project code. SHA-256 provenance is in docs/adif-sources.json.
 The shared .gitattributes settings are adapted to disable text normalization for
 these schemas, preserving their reviewed upstream bytes across Git checkouts.
 
-Optional XML::Parser 2.59 and XML::LibXML 2.0213 are separately installed under
+Optional XML::Parser 2.61 and XML::LibXML 2.0213 are separately installed under
 the same terms as Perl itself (Artistic License or GPL, per upstream notices).
 Their code, Expat/libxml2 libraries and build/runtime dependencies are not
 redistributed in this source package; their own notices remain controlling.

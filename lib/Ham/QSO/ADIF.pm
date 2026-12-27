@@ -724,8 +724,8 @@ sub _decode_adx {
         }
     }
     my $available = eval { require XML::Parser; 1 };
-    fail('QSO_E_DEPENDENCY', 'ADX import requires optional XML::Parser 2.59 or later')
-        if !$available || $XML::Parser::VERSION < 2.59;
+    fail('QSO_E_DEPENDENCY', 'ADX import requires optional XML::Parser 2.61 or later')
+        if !$available || $XML::Parser::VERSION < 2.61;
     my $state = {
         header       => {},
         records      => [],
@@ -1024,7 +1024,7 @@ An ADI header begins with text and requires EOH; values are consumed by declared
 length, so embedded tags remain data. Import permits deprecated values; export
 rejects them rather than emitting invalid ADIF or silently discarding them.
 
-ADX import requires optional XML::Parser 2.59+. DTDs, external entities, nested
+ADX import requires optional XML::Parser 2.61+. DTDs, external entities, nested
 field markup and CDATA inside fields are rejected. Namespace prefixes and
 processing instructions are ignored; uppercase local names are required.
 
@@ -1067,7 +1067,7 @@ field set separately. Does not claim a complete or legally compliant contact.
 Checks structure and values against the requested direction's application rules
 and the bundled official CC0 XML schema.
 Direction is export (default, ADIF 3.1.8) or import (generic 3.0.2..3.1.8).
-Returns 1 or throws. Requires optional XML::Parser 2.59+ and XML::LibXML 2.0213+.
+Returns 1 or throws. Requires optional XML::Parser 2.61+ and XML::LibXML 2.0213+.
 The official schemas document limitations; passing XSD alone is not a claim of
 exhaustive field semantics. No network access or external entity loading occurs.
 Schemas are resolved relative to the installed module at load time. Changing the

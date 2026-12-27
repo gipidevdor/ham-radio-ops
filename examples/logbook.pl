@@ -47,7 +47,7 @@ my $adx = $log->export_adif(format => 'adx');
 if (
     eval {
         require XML::Parser;
-        XML::Parser->VERSION('2.59');
+        XML::Parser->VERSION('2.61');
         require XML::LibXML;
         XML::LibXML->VERSION('2.0213');
         1;
@@ -58,5 +58,5 @@ if (
     print "Official ADX schema validation PASS\n";
 }
 else {
-    print "SKIP optional ADX schema validation (requires XML::Parser 2.59+, XML::LibXML 2.0213+)\n";
+    print "SKIP optional ADX schema validation (requires XML::Parser 2.61+, XML::LibXML 2.0213+)\n";
 }

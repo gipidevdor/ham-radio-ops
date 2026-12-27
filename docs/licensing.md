@@ -16,7 +16,8 @@ The additional CC0 text applies only to external files expressly identified as
 CC0 in their provenance inventory. Including its terms does not change the
 Artistic 2.0 licence of the project's original code or documentation.
 
-The rights review is dated **2026-11-07**. The machine-readable record identifies
+The rights review is dated **2026-11-07**, with updated GitHub Actions and
+XML::Parser licensing checked on **2026-12-27**. The machine-readable record identifies
 reused project files, source revision/paths/hashes, original fixtures, external
 publications and directly invoked tools. It records the reviewed contents;
 it is not a blanket permission to import external material.

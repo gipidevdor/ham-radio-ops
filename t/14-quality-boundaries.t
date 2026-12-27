@@ -156,7 +156,7 @@ subtest 'ADX structure and resource location' => sub {
     plan skip_all => 'optional XML validators unavailable'
         unless eval {
         require XML::Parser;
-        XML::Parser->VERSION('2.59');
+        XML::Parser->VERSION('2.61');
         require XML::LibXML;
         XML::LibXML->VERSION('2.0213');
         1;

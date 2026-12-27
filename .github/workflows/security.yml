@@ -26,6 +26,10 @@ jobs:
       - name: Install full dependency set and current advisory database
         run: |
           cpanm --notest --installdeps --with-develop --with-recommends .
+          cpanm --notest --skip-satisfied 'CPAN::Meta::YAML~0.021' 'File::Path~2.21' 'JSON::XS~4.05' \
+            'Module::Load~0.40' 'YAML::Tiny~1.77' 'Net::FTP~3.17'
+          perl -e 'use CPAN::Meta::YAML 0.021 (); use File::Path 2.21 (); use JSON::XS 4.05 ();
+            use Module::Load 0.40 (); use YAML::Tiny 1.77 (); use Net::FTP 3.17 ();'
           cpanm --notest CPAN::Audit CPANSA::DB Module::CPANfile PPI 'Pod::Man~v6.1.1'
           perl Makefile.PL
           make

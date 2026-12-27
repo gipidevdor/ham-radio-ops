@@ -38,8 +38,8 @@
     {
       "bundled": false,
       "license": "MIT",
-      "license_url": "https://github.com/actions/upload-pages-artifact/blob/fc324d3547104276b827a68afc52ff2a11cc49c9/LICENSE",
-      "ref": "fc324d3547104276b827a68afc52ff2a11cc49c9",
+      "license_url": "https://github.com/actions/upload-pages-artifact/blob/184611a949513b20f61dfa428290541c8711cfdf/LICENSE",
+      "ref": "184611a949513b20f61dfa428290541c8711cfdf",
       "repository": "actions/upload-pages-artifact"
     },
     {
@@ -77,15 +77,15 @@
     {
       "bundled": false,
       "license": "MIT",
-      "license_url": "https://github.com/shogo82148/actions-setup-perl/blob/84c44b5a14f12b311f1bf3d2a70c8807f30b7ab2/LICENSE.md",
-      "ref": "84c44b5a14f12b311f1bf3d2a70c8807f30b7ab2",
+      "license_url": "https://github.com/shogo82148/actions-setup-perl/blob/83c39f87ffa49f6751c40251b90515b889a87cea/LICENSE.md",
+      "ref": "83c39f87ffa49f6751c40251b90515b889a87cea",
       "repository": "shogo82148/actions-setup-perl"
     },
     {
       "bundled": false,
       "license": "MIT",
-      "license_url": "https://github.com/vmactions/freebsd-vm/blob/c46abacb49f09938ca4e1702d15d836285d694cc/LICENSE",
-      "ref": "c46abacb49f09938ca4e1702d15d836285d694cc",
+      "license_url": "https://github.com/vmactions/freebsd-vm/blob/ce0e1b31d546d0c27ad43c9ec18f10bca2487915/LICENSE",
+      "ref": "ce0e1b31d546d0c27ad43c9ec18f10bca2487915",
       "repository": "vmactions/freebsd-vm"
     },
     {
@@ -335,7 +335,7 @@
     "reference_scope": "Pinned source comparison for the provenance review; adapted files are not claimed byte-identical.",
     "repository": "https://github.com/gipidevdor/ham-cw"
   },
-  "reviewed_on": "2026-11-07",
+  "reviewed_on": "2026-12-27",
   "schema_version": 1,
   "scope": "Recorded project reuse, fixture provenance and directly invoked tools. This is not a transitive dependency SBOM or a grant of rights in external works."
 }

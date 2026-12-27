@@ -36,9 +36,9 @@
   "optional_dependencies": [
     {
       "module": "XML::Parser",
-      "version": "2.59",
+      "version": "2.61",
       "license": "Same terms as Perl itself",
-      "source": "https://metacpan.org/release/TODDR/XML-Parser-2.59",
+      "source": "https://metacpan.org/release/TODDR/XML-Parser-2.61",
       "bundled": false
     },
     {

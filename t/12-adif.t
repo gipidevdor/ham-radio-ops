@@ -144,7 +144,7 @@ throws(
 );
 
 SKIP: {
-    eval { require XML::Parser; XML::Parser->VERSION('2.59'); 1 }
+    eval { require XML::Parser; XML::Parser->VERSION('2.61'); 1 }
         or skip 'optional XML::Parser unavailable', 15;
     my $adx =
         $adif->encode(format => 'adx', header => \%header, types => \%types, records => \@records);
@@ -193,7 +193,7 @@ SKIP: {
 SKIP: {
     eval {
         require XML::Parser;
-        XML::Parser->VERSION('2.59');
+        XML::Parser->VERSION('2.61');
         require XML::LibXML;
         XML::LibXML->VERSION('2.0213');
         1;
@@ -303,7 +303,7 @@ subtest 'ADX default types and import compatibility' => sub {
     plan skip_all => 'optional XML parsers unavailable'
         unless eval {
         require XML::Parser;
-        XML::Parser->VERSION('2.59');
+        XML::Parser->VERSION('2.61');
         require XML::LibXML;
         XML::LibXML->VERSION('2.0213');
         1;

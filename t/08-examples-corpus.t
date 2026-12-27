@@ -28,7 +28,7 @@ is($status, 0, 'independent examples from an empty working directory');
 
 my $older_xml = tempdir(CLEANUP => 1);
 mkdir "$older_xml/XML" or die $!;
-for my $module (['Parser', '2.58'], ['LibXML', '2.0212']) {
+for my $module (['Parser', '2.60'], ['LibXML', '2.0212']) {
     open my $output, '>', "$older_xml/XML/$module->[0].pm" or die $!;
     print {$output} "package XML::$module->[0]; our \$VERSION = '$module->[1]'; 1;\n" or die $!;
     close $output                                                                     or die $!;

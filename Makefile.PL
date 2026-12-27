@@ -81,7 +81,7 @@ WriteMakefile(
                 suggests => {
                     'Ham::CW'     => '0.001',
                     'Ham::RTTY'   => '0.001',
-                    'XML::Parser' => '2.59',
+                    'XML::Parser' => '2.61',
                     'XML::LibXML' => '2.0213'
                 }
             },
@@ -103,7 +103,7 @@ WriteMakefile(
                     'Pod::Simple'             => '3.48',
                     'Markdown::Perl'          => '1.14',
                     'HTML::Tree'              => '5.07',
-                    'XML::Parser'             => '2.59',
+                    'XML::Parser'             => '2.61',
                     'XML::LibXML'             => '2.0213',
                     URI                       => '5.40',
                     PPI                       => '1.291'
