@@ -60,6 +60,7 @@ LICENSES/CC0-1.0.txt
 maint/archive.pl
 maint/audit-dependencies.pl
 maint/benchmark.pl
+maint/build-security-perl.sh
 maint/build-site.pl
 maint/check-cli-install.pl
 maint/check-dist.pl
@@ -93,5 +94,6 @@ xt/kwalitee.t
 xt/licenses.t
 xt/metadata.t
 xt/pod.t
+xt/security-audit.t
 xt/site.t
 xt/tidy.t

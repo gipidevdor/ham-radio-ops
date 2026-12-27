@@ -27,6 +27,19 @@ The [dated CI and audit record](ci-results.json) identifies the actual source,
 scanner, database and workflow outcomes. No inherited audit JSON is relabelled
 as a current result for this repository.
 
+## Security runner
+
+The security workflow builds Perl 5.44.0 with both upstream CVE-2026-15534
+patches. It verifies source and patch SHA-256 digests, runs the regex suite
+and retains the hashes, test log and interpreter configuration alongside the
+audit reports. The patched binary still reports 5.44.0. Version-based findings
+remain blocking even when a patch has been applied.
+
+The installed audit also checks observed versions absent from the database's
+release inventory. It adds these versions to a temporary copy of the inventory
+for CPAN::Audit to match against the original advisories. The declared audit
+continues to check the ranges supported by the distribution.
+
 ## Observed dependency audit
 
 The completed GitHub audit of revision `14ef9f7` on 2026-11-07 used
