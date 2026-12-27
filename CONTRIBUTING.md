@@ -74,6 +74,7 @@ production modules, including adapters and CLI. Collect with both codecs present
 exclude their implementation from this distribution's coverage inventory.
 
 ```sh
+export DEVEL_COVER_DB_FORMAT=JSON
 HARNESS_PERL_SWITCHES='-MDevel::Cover=-db,cover_db,-blib,0,-coverage,statement,branch,condition,-select,lib/Ham/QSO,-ignore,^t/' prove -lr t
 perl maint/coverage.pl cover_db
 ```

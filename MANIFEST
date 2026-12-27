@@ -67,6 +67,7 @@ maint/check-dist.pl
 maint/check-install.pl
 maint/check-licenses.pl
 maint/coverage.pl
+maint/patch-security-ssl.sh
 maint/site.css
 Makefile.PL
 MANIFEST			This list of files

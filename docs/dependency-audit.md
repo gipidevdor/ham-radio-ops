@@ -27,6 +27,27 @@ The [dated CI and audit record](ci-results.json) identifies the actual source,
 scanner, database and workflow outcomes. No inherited audit JSON is relabelled
 as a current result for this repository.
 
+## Coverage database
+
+The author job sets `DEVEL_COVER_DB_FORMAT=JSON` for both writing and
+reading its fresh coverage database. This keeps coverage records out of
+the Sereal decoder even when Devel::Cover detects the optional codecs.
+Both codecs remain in the installed audit. This setting does not patch
+their bundled miniz code or change the coverage thresholds.
+
+## Public suffix updater, 2026-12-27
+
+The [pull request audit](https://github.com/gipidevdor/ham-radio-ops/actions/runs/52156717813)
+reported six installed and thirty declared matches. Two installed matches
+concern the list updater in IO::Socket::SSL 2.099. The security job applies the
+[upstream patch](https://github.com/noxxi/p5-io-socket-ssl/commit/6e756466cd7005bcdb2e0e18eb140f33a2355c78)
+for CVE-2026-129891 and CVE-2026-129892 to the active CI installation.
+It verifies the patch and module hashes, checks HTTPS and rejection of an
+early data terminator offline on a staging copy, then verifies the module
+loaded by a fresh Perl process. The artifact includes the check output.
+A new release or unexpected source requires review. Version 2.099 still
+matches the database. Installed and declared findings remain blocking.
+
 ## Security runner
 
 The security workflow builds Perl 5.44.0 with both upstream CVE-2026-15534

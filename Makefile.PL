@@ -92,6 +92,7 @@ WriteMakefile(
                     'Perl::MinimumVersion'    => '1.44',
                     'CPAN::Audit'             => '20261013.002',
                     'Devel::Cover'            => 0,
+                    'JSON::MaybeXS'           => 0,
                     'Test::Pod'               => '1.48',
                     'Test::CPAN::Meta'        => 0,
                     'Test::CPAN::Changes'     => 0,
